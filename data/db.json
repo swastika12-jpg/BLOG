@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "id": "abd7a33d-ca83-439a-a4c1-b22cda3953ea",
+      "email": "admin@blog.com",
+      "name": "Admin Author",
+      "passwordHash": "09a8746dd4f54ed30e30ca29276ed6b5:6b80d6b0558af3d8d2a769aa5b5de88ea3baf594b4a8a4a2afa18b0dccd6f259f2ba0f6caaa29128c91fb4dc9ea71ae562ee691f82e2789167fcf44cb4062e23",
+      "createdAt": "2026-06-29T14:02:05.236Z"
+    },
+    {
+      "id": "f541477c-72e1-4a1f-905f-de1f2adf81de",
+      "name": "universetalk",
+      "email": "swastikadubey91@gmail.com",
+      "passwordHash": "c78d99158fdcee5ec224c0543c44c445:0977b5e2785509a0f2a1378288654e67d144de8e7391612a5420b94d680439484a866b598b2d064455a2a8382456eeed085874fa919a4446fd3d5e3a85b823e7",
+      "createdAt": "2026-06-29T15:07:36.813Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "8f083ef8-e232-4608-b897-5c4cd0a889fe",
+      "title": "Welcome to the Next.js Blog Platform",
+      "summary": "Explore full-stack features of our new blogging engine with nested comments and JWT authentication.",
+      "content": "Welcome to our custom-built full-stack blog platform! This project is designed to show how to build clean, modern, and highly interactive web applications using standard Next.js APIs.\n\n### Key Features of this Platform:\n1. **JWT Authentication**: User login and registration, persisting credentials securely in HTTP-only cookies.\n2. **Interactive Comments**: Users can read and post comments. Posts and comments are refreshed instantly.\n3. **Markdown Post Previews**: A dual-pane post editor that supports instant Markdown styling.\n4. **Rich Theme support**: Transition effortlessly between a premium glassmorphic dark mode and a sleek light mode.\n\nFeel free to sign up, write your own posts, and leave comments on existing discussions!",
+      "authorId": "abd7a33d-ca83-439a-a4c1-b22cda3953ea",
+      "authorName": "Admin Author",
+      "createdAt": "2026-06-28T14:02:05.236Z",
+      "updatedAt": "2026-06-28T14:02:05.236Z"
+    },
+    {
+      "id": "f102f96c-2ef7-4877-aaee-5587838e474c",
+      "title": "Mastering Custom CSS Modules in Web Design",
+      "summary": "Learn why Vanilla CSS and CSS Modules are superior to Tailwind for custom micro-interactions.",
+      "content": "When building highly refined, premium user experiences, Tailwind CSS can occasionally feel restrictive. Inline utility utility-hell makes complex styling structures messy to maintain.\n\nCSS Modules offer the perfect middle ground:\n- **Scoping by Default**: Class names are hashed automatically, preventing style leaks.\n- **Full CSS Power**: Easy usage of standard CSS variables, keyframes, transitions, and clip-paths.\n- **Performance**: Zero-runtime stylesheet generation.\n\nIn this project, we utilize CSS modules to structure beautiful glassmorphism, focus borders, and theme transformations.",
+      "authorId": "abd7a33d-ca83-439a-a4c1-b22cda3953ea",
+      "authorName": "Admin Author",
+      "createdAt": "2026-06-29T09:02:05.236Z",
+      "updatedAt": "2026-06-29T09:02:05.236Z"
+    },
+    {
+      "id": "bfe05ff2-e387-4054-84a1-25c2249aa1cf",
+      "title": "My First Blog Post",
+      "summary": "This is a **bold** body text.",
+      "content": "This is a **bold** body text.",
+      "authorId": "abd7a33d-ca83-439a-a4c1-b22cda3953ea",
+      "authorName": "Admin Author",
+      "createdAt": "2026-06-29T14:06:29.860Z",
+      "updatedAt": "2026-06-29T14:06:29.860Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "f9ff76da-1c13-4420-a558-efe672720f38",
+      "postId": "8f083ef8-e232-4608-b897-5c4cd0a889fe",
+      "content": "Wow, this application loads incredibly fast and the style is very sleek! Excellent work.",
+      "authorId": "abd7a33d-ca83-439a-a4c1-b22cda3953ea",
+      "authorName": "Guest Reviewer",
+      "createdAt": "2026-06-28T18:02:05.236Z"
+    }
+  ]
+}
